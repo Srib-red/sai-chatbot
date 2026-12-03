@@ -1,0 +1,30 @@
+[
+  {
+    "id": "host_001",
+    "type": "hostel",
+    "text": "Hostel gate timings: hostel residents must be inside the campus by 21:00 on weekdays and 22:00 on weekends.",
+    "keywords": [
+      "hostel timing",
+      "hostel gate",
+      "curfew",
+      "hostel rules",
+      "gate timing"
+    ],
+    "source": "SAMPLE - REPLACE WITH REAL DATA"
+  },
+  {
+    "id": "host_002",
+    "type": "hostel",
+    "text": "The hostel mess serves breakfast 7:30-9:00, lunch 12:30-14:00 and dinner 19:30-21:00.",
+    "keywords": [
+      "mess",
+      "food",
+      "mess timing",
+      "canteen",
+      "dinner",
+      "breakfast",
+      "lunch"
+    ],
+    "source": "SAMPLE - REPLACE WITH REAL DATA"
+  }
+]

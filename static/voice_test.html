@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sai Assist - voice test</title>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 640px; margin: 32px auto; padding: 0 16px; color: #1d2330; }
+  h1 { font-size: 1.3rem; }
+  .card { border: 1px solid #d5d9e2; border-radius: 12px; padding: 16px; margin: 16px 0; }
+  button { padding: 10px 18px; border-radius: 8px; border: 0; background: #1f4fd8; color: #fff; font-size: 1rem; cursor: pointer; }
+  button.rec { background: #c62828; }
+  textarea { width: 100%; box-sizing: border-box; min-height: 70px; font-size: 1rem; padding: 8px; }
+  .ok { color: #1b7f3b; } .bad { color: #c62828; } .muted { color: #6b7385; font-size: .9rem; }
+  #out { font-size: 1.1rem; margin-top: 10px; min-height: 1.4em; }
+</style>
+</head>
+<body>
+<h1>Sai Assist: voice test</h1>
+<p class="muted">Check each part works before using voice in the chat. Use Chrome or Edge on http://127.0.0.1:8000</p>
+
+<div class="card">
+  <b>Status</b>
+  <div id="status" class="muted">checking…</div>
+</div>
+
+<div class="card">
+  <b>1. Speech to text (Whisper)</b><br><br>
+  <button id="mic">🎤 Start recording</button>
+  <div id="out" class="muted">Press the button, say "Where does the dean sit?", press it again.</div>
+</div>
+
+<div class="card">
+  <b>2. Text to speech (Piper)</b><br><br>
+  <textarea id="txt">The Dean of the School of Computing and Data Science sits in Academic Block 2, Room 207.</textarea><br><br>
+  <button id="speak">🔊 Speak</button>
+  <button id="stop" style="background:#6b7385">Stop</button>
+  <div id="ttsmsg" class="muted"></div>
+</div>
+
+<script src="/static/voice.js"></script>
+<script>
+const $ = id => document.getElementById(id);
+
+SaiVoice.status().then(s => {
+  $("status").innerHTML =
+    `Speech to text: <b class="${s.stt ? "ok" : "bad"}">${s.stt ? "installed" : "NOT installed"}</b> (${s.whisper_model || "-"}) &nbsp; ` +
+    `Text to speech: <b class="${s.tts ? "ok" : "bad"}">${s.tts ? "installed" : "not installed (browser voice will be used)"}</b> (${s.piper_voice || "-"})`;
+});
+
+$("mic").onclick = async () => {
+  const btn = $("mic"), out = $("out");
+  try {
+    if (!SaiVoice.isRecording) {
+      await SaiVoice.startRecording();
+      btn.textContent = "⏹ Stop and transcribe"; btn.classList.add("rec");
+      out.textContent = "Listening…";
+    } else {
+      btn.disabled = true; out.textContent = "Transcribing… (the first time loads the model and can take 20-60s)";
+      const t0 = performance.now();
+      const text = await SaiVoice.stopRecording();
+      out.className = ""; out.textContent = text ? `"${text}"  (${((performance.now() - t0) / 1000).toFixed(1)}s)` : "(no speech detected)";
+    }
+  } catch (e) { out.className = "bad"; out.textContent = e.message; SaiVoice.cancelRecording(); }
+  finally { if (!SaiVoice.isRecording) { btn.textContent = "🎤 Start recording"; btn.classList.remove("rec"); } btn.disabled = false; }
+};
+
+$("speak").onclick = async () => {
+  $("ttsmsg").textContent = "Generating speech…";
+  const t0 = performance.now();
+  try { await SaiVoice.speak($("txt").value); $("ttsmsg").textContent = `Started in ${((performance.now() - t0) / 1000).toFixed(1)}s`; }
+  catch (e) { $("ttsmsg").className = "bad"; $("ttsmsg").textContent = e.message; }
+};
+$("stop").onclick = () => SaiVoice.stopSpeaking();
+</script>
+</body>
+</html>

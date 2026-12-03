@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sai Assist — Campus Assistant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/styles.css?v=4">
+</head>
+<body>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="brand-logo" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+            <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <div class="brand-title-row">
+            <h1>Sai Assist</h1>
+            <span class="status-pill" id="health-pill" title="Checking campus knowledge base…">
+              <span class="status-dot"></span>
+              <span id="health-text">Connecting…</span>
+            </span>
+          </div>
+          <p class="brand-subtitle">Sai University Verified Campus Assistant</p>
+        </div>
+      </div>
+
+      <div class="controls">
+        <div class="action-buttons">
+          <button type="button" id="theme-toggle" class="icon-btn" title="Toggle light/dark theme" aria-label="Toggle light or dark theme">
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="4"/>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+            </svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+            </svg>
+          </button>
+
+          <button type="button" id="speak-toggle" class="icon-btn" title="Read answers aloud: off" aria-label="Read answers aloud" aria-pressed="false" hidden>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M11 5 6 9H2v6h4l5 4V5Z"/>
+              <path d="M15.5 8.5a5 5 0 0 1 0 7"/>
+              <path d="M19 5a9 9 0 0 1 0 14"/>
+            </svg>
+          </button>
+
+          <button type="button" id="clear" class="new-chat-btn" title="Start a fresh conversation">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 5v14M5 12h14"/>
+            </svg>
+            <span>New chat</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="workspace">
+    <div id="chat" class="chat-scroll" aria-live="polite">
+      <!-- Hero welcome or messages rendered here -->
+    </div>
+
+    <button type="button" id="scroll-bottom" class="scroll-bottom-btn" aria-label="Scroll to latest message" hidden>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="m6 9 6 6 6-6"/>
+      </svg>
+    </button>
+
+    <div class="composer-dock">
+      <div class="composer-container">
+        <div class="quick-strip" id="quick-strip" hidden></div>
+
+        <form id="form" class="composer-box">
+          <button type="button" id="prompts-toggle" class="prompts-toggle" title="Quick question suggestions" aria-label="Toggle quick question suggestions">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/>
+            </svg>
+          </button>
+
+          <textarea
+            id="q"
+            rows="1"
+            autocomplete="off"
+            placeholder="Ask about rooms, exams, fees, hostel, transport…"
+            maxlength="500"
+            aria-label="Ask a question"
+          ></textarea>
+
+          <div class="composer-actions">
+            <span id="char-count" class="char-count" hidden>0/500</span>
+            <button type="button" id="mic" class="mic-btn" title="Speak your question" aria-label="Speak your question" hidden>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/>
+                <path d="M19 10v2a7 7 0 0 1-14 0v-2"/>
+                <line x1="12" x2="12" y1="19" y2="22"/>
+              </svg>
+            </button>
+            <button id="send" type="submit" aria-label="Send message" disabled>
+              <svg class="send-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 12h14"/>
+                <path d="m12 5 7 7-7 7"/>
+              </svg>
+            </button>
+          </div>
+        </form>
+
+        <div class="composer-footer">
+          <span>Answers are grounded strictly in verified campus records.</span>
+          <span class="kbd-hint"><kbd>Enter</kbd> to send · <kbd>Shift + Enter</kbd> new line</span>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="/static/voice.js?v=1"></script>
+  <script src="/static/app.js?v=4"></script>
+</body>
+</html>

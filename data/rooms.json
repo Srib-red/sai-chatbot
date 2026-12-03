@@ -1,0 +1,37 @@
+[
+  {
+    "id": "room_001",
+    "type": "location",
+    "text": "The main library is on the ground floor of the Central Block. It is open Mon-Sat, 8:30-20:00, and closed on Sundays.",
+    "keywords": [
+      "library",
+      "reading room",
+      "books"
+    ],
+    "source": "SAMPLE - REPLACE WITH REAL DATA"
+  },
+  {
+    "id": "room_002",
+    "type": "location",
+    "text": "The CSE computer labs are on the first floor of Academic Block 2, Rooms 110 to 114.",
+    "keywords": [
+      "computer lab",
+      "cse lab",
+      "labs"
+    ],
+    "source": "SAMPLE - REPLACE WITH REAL DATA",
+    "department": "CSE"
+  },
+  {
+    "id": "room_003",
+    "type": "location",
+    "text": "The Administrative Office is on the ground floor of the Central Block, Room 001. It is open Mon-Fri, 9:00-17:00.",
+    "keywords": [
+      "admin office",
+      "administration",
+      "admin block",
+      "office"
+    ],
+    "source": "SAMPLE - REPLACE WITH REAL DATA"
+  }
+]

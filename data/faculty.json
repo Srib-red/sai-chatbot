@@ -1,0 +1,38 @@
+[
+  {
+    "id": "fac_001",
+    "type": "location",
+    "text": "The Dean of the School of Computing and Data Science sits in Academic Block 2, Next to Room 207. Office hours: Mon-Fri, 10:00-16:00.",
+    "keywords": [
+      "dean",
+      "scds head",
+      "dean cabin",
+      "dean office",
+      "dean room"
+    ],
+    "source": "Problem statement example - VERIFY"
+  },
+  {
+    "id": "fac_002",
+    "type": "location",
+    "text": "Dr. Example Kumar, Professor of Computer Science, sits in Academic Block 2, Room 214. Office hours: Tue and Thu, 14:00-16:00.",
+    "keywords": [
+      "example kumar",
+      "kumar sir",
+      "kumar cabin"
+    ],
+    "source": "SAMPLE - REPLACE WITH REAL DATA"
+  },
+  {
+    "id": "fac_003",
+    "type": "location",
+    "text": "The Head of the Department of Mechanical Engineering sits in Academic Block 1, Room 105. Office hours: Mon-Fri, 11:00-15:00.",
+    "keywords": [
+      "mech hod",
+      "mechanical hod",
+      "mechanical head"
+    ],
+    "source": "SAMPLE - REPLACE WITH REAL DATA",
+    "department": "all"
+  }
+]

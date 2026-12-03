@@ -1,0 +1,24 @@
+[
+  {
+    "id": "faq_001",
+    "type": "faq",
+    "text": "To get a bonafide certificate, submit the request form at the Administrative Office, Central Block Room 001. It is usually ready in 2 working days.",
+    "keywords": [
+      "bonafide",
+      "certificate",
+      "bonafide certificate"
+    ],
+    "source": "SAMPLE - REPLACE WITH REAL DATA"
+  },
+  {
+    "id": "faq_002",
+    "type": "faq",
+    "text": "Scholarship applications are submitted through the student portal. For questions, contact the Scholarship Cell at the Administrative Office.",
+    "keywords": [
+      "scholarship",
+      "scholarships",
+      "financial aid"
+    ],
+    "source": "SAMPLE - REPLACE WITH REAL DATA"
+  }
+]

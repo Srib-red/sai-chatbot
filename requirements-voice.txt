@@ -1,0 +1,5 @@
+# Voice is optional. Install these one by one (see README) so a failure in one doesn't block the others.
+python-multipart
+faster-whisper
+piper-tts
+av<19

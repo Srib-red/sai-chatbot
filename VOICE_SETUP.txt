@@ -1,0 +1,15 @@
+VOICE ADD-ON FOR SAI ASSIST
+===========================
+Unzip this into your sai-assist folder (it only ADDS files, it overwrites nothing of yours):
+  app/voice.py            speech-to-text (Whisper) and text-to-speech (Piper)
+  app/voice_routes.py     the /stt, /tts and /voice/status API routes
+  static/voice.js         browser code: record the mic, play the speech
+  static/voice_test.html  a small page to test voice on its own
+  requirements-voice.txt  list of voice packages
+  voices/README.txt
+
+ONE EDIT in app/main.py (2 small changes):
+  1. Change the line   from . import config, db, rag
+     to                from . import config, db, rag, voice_routes
+  2. Right after the line   db.init_db()
+     add the line           app.include_router(voice_routes.router)

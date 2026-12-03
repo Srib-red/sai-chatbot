@@ -1,0 +1,15 @@
+[
+  {
+    "id": "con_001",
+    "type": "contacts",
+    "text": "The Administrative Office can be reached at admin@example.edu or +91-00000-00000 (sample number).",
+    "keywords": [
+      "contact",
+      "phone number",
+      "email",
+      "admin email",
+      "admin phone"
+    ],
+    "source": "SAMPLE - REPLACE WITH REAL DATA"
+  }
+]

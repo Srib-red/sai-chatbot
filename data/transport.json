@@ -1,0 +1,14 @@
+[
+  {
+    "id": "trans_001",
+    "type": "transport",
+    "text": "University buses leave the main gate for the city centre at 7:30, 8:30 and 9:30 in the morning and return at 16:30 and 17:30.",
+    "keywords": [
+      "bus",
+      "bus timing",
+      "transport",
+      "university bus"
+    ],
+    "source": "SAMPLE - REPLACE WITH REAL DATA"
+  }
+]

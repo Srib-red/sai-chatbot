@@ -1,0 +1,1488 @@
+[
+  {
+    "id": "exam_gen_001",
+    "type": "timetable",
+    "text": "The End Semester (Odd) examinations of December 2026 for SCDS, SOL, SOB, SAS, SOT and SOAI run from Monday, 7 December 2026 to Friday, 18 December 2026. Every exam is held from 10:00 AM to 12:30 PM. There are 11 exam days. The timetable lists no exam on Sunday, 13 December 2026.",
+    "keywords": [
+      "exam timetable",
+      "exam schedule",
+      "exam dates",
+      "end sem",
+      "endsem",
+      "end semester",
+      "end semester exams",
+      "when do exams start",
+      "exam period"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_day_01",
+    "type": "timetable",
+    "text": "Exams on Monday, 7 December 2026, 10:00 AM to 12:30 PM: SCDS - Semester 1: Programming in C (CS101), Semester 5: Theory of Computation (CS102), Semester 7: Agentic AI & Autonomous Intelligence (CDS405); SOL - Semester 1: Legal Methods (SL001), Semester 3: Law of Contract - II (SL014), Semester 5: Company Law (SL023), Semester 7: Competition Law and Policy (SL082); SOB - Semester 3: Corporate & Business Law (05BBA303 / 05COA303); SAS - Semester 1: Introduction to Cognitive Neuroscience (NEU101), Semester 3: Environmental Biotechnology (BT105), Semester 3: Introduction to Research Methodology (PSY302), Semester 5: Cell Physiology (BIO203), Semester 5: Macroeconomic Theory (ECO302), Semester 5: Counselling Psychology (PSY503); SOT - Semester 1: General Mathematics (MATH100A), Semester 3: Environmental Biotechnology (BT105); SOAI - Semester 1: Introduction to Programming Concepts in C (ABAI1007L), Semester 3: Frontiers of ML (ABAI2005L).",
+    "keywords": [
+      "7 december",
+      "7th december",
+      "december 7",
+      "7 dec",
+      "7-12-2026"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_day_02",
+    "type": "timetable",
+    "text": "Exams on Tuesday, 8 December 2026, 10:00 AM to 12:30 PM: SCDS - Semester 3: Linear Algebra (MATH103); SOAI - Semester 3: Differential Equations (ABAI1002L).",
+    "keywords": [
+      "8 december",
+      "8th december",
+      "december 8",
+      "8 dec",
+      "8-12-2026"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_day_03",
+    "type": "timetable",
+    "text": "Exams on Wednesday, 9 December 2026, 10:00 AM to 12:30 PM: SCDS - Semester 1: Engineering Foundations and Applications (CS108); SOL - Semester 1: Law of Torts (SL002), Semester 3: Constitutional Law 1 (SL015), Semester 5: Property Law (SL032), Semester 7: Securities Law (SL062); SOB - Semester 1: Introduction to Financial Accounting (05BBA103), Semester 3: Human Resource Management (05BBA302 / 05COA302); SAS - Semester 1: Developmental Psychology I (PSY102), Semester 3: Neurodevelopment (NEU201), Semester 5: Proteins and Enzymes (BIO307), Semester 5: Molecular Neuroscience (BT302), Semester 5: Introduction to Literature (LIT 101), Semester 5: Introduction to Philosophy (PHL101); SOT - Semester 1: Basics of Chemistry (BT102); SOAI - Semester 3: Image Processing (ABAI2010L).",
+    "keywords": [
+      "9 december",
+      "9th december",
+      "december 9",
+      "9 dec",
+      "9-12-2026"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_day_04",
+    "type": "timetable",
+    "text": "Exams on Thursday, 10 December 2026, 10:00 AM to 12:30 PM: SCDS - Semester 3: Design and Analysis of Algorithms (CS304); SAS - Semester 3: Psychopathology I (PSY301), Semester 5: Organizational Psychology (PSY502).",
+    "keywords": [
+      "10 december",
+      "10th december",
+      "december 10",
+      "10 dec",
+      "10-12-2026"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_day_05",
+    "type": "timetable",
+    "text": "Exams on Friday, 11 December 2026, 10:00 AM to 12:30 PM: SCDS - Semester 1: Frontiers of AI (ABAI1009P), Semester 5: Cybersecurity: Fundamental Concepts and Management (CDS203), Semester 7: Software Engineering (CDS206); SOL - Semester 1: Introduction to International Relations (SL003), Semester 3: Political Science 3 (SL016), Semester 7: Interpretation of Statutes (SL035), Semester 9: Media Laws (SL046); SOB - Semester 1: Frontiers of AI (ABAI1009P); SAS - Semester 1: Frontiers of AI (ABAI1009P), Semester 3: Modern Indian Economy (EC0212), Semester 3: Neuroanatomy (NEU202), Semester 5: Applied Biological Sciences (BIO305), Semester 5: Conflicts in Contemporary International Relations (MIN101), Semester 5: Psychiatry and Mood Disorders (NEU301), Semester 7: Psychiatry and Mood Disorders (NEU301); SOT - Semester 1: Frontiers of AI (ABAI1009P), Semester 3: Neuroanatomy (NEU202); SOAI - Semester 1: Frontiers of AI (ABAI1009P), Semester 3: Discrete Mathematics & Set Theory (ABAI2001L).",
+    "keywords": [
+      "11 december",
+      "11th december",
+      "december 11",
+      "11 dec",
+      "11-12-2026"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_day_06",
+    "type": "timetable",
+    "text": "Exams on Saturday, 12 December 2026, 10:00 AM to 12:30 PM: SCDS - Semester 1: Indian Constitution and Democracy (00VAC101), Semester 3: Intelligent Embedded Systems (CS212), Semester 3: Professional Skills and Career Readiness (MDC202), Semester 5: Computer Networks (CS208), Semester 7: TinyML (CDS303); SOL - Semester 1: English I (SL006), Semester 3: Economics 3 (SL018), Semester 5: Human Rights and Duties (SL057), Semester 7: Human Rights and Duties (SL057); SOB - Semester 1: Indian Constitution and Democracy (00VAC101), Semester 3: Operations Research (BUS202); SAS - Semester 1: Indian Constitution and Democracy (00VAC101), Semester 3: Operations Research (BUS202), Semester 5: Analytical Methods and Instrumentation (BIO400); SOT - Semester 1: Indian Constitution and Democracy (00VAC101), Semester 3: Operations Research (BUS202); SOAI - Semester 1: Indian Constitution and Democracy (00VAC101).",
+    "keywords": [
+      "12 december",
+      "12th december",
+      "december 12",
+      "12 dec",
+      "12-12-2026"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_day_07",
+    "type": "timetable",
+    "text": "Exams on Monday, 14 December 2026, 10:00 AM to 12:30 PM: SCDS - Semester 3: Web Technology and Internet Programming (CS213), Semester 5: Forensic Psychology (PSY504); SOB - Semester 3: Financial Reporting and Analysis (05COA301); SAS - Semester 3: Foundations of Biological Systems (BIO208), Semester 5: Ethics (PHIL301), Semester 5: Forensic Psychology (PSY504); SOT - Semester 3: Foundations of Biological Systems (BIO208).",
+    "keywords": [
+      "14 december",
+      "14th december",
+      "december 14",
+      "14 dec",
+      "14-12-2026"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_day_08",
+    "type": "timetable",
+    "text": "Exams on Tuesday, 15 December 2026, 10:00 AM to 12:30 PM: SCDS - Semester 1: Applied Mathematics (MATH106), Semester 5: Deep Learning (CDS301); SOL - Semester 1: Psychology I- Introduction to Psychology (SL004), Semester 3: Psychology III -Community Psychology (SL017), Semester 5: Law of Evidence (SL033), Semester 7: Cyber Laws (SL045), Semester 9: Cyber Laws (SL045); SOB - Semester 1: Business Mathematics and Statistics (05BBA101), Semester 3: Fintech - Introduction to BFSI and Fintech (ABAI2107L); SAS - Semester 1: Introduction to Zoology (BIO102), Semester 1: Introduction to Psychology (PSY101), Semester 3: Basic Chemical Engineering (BT104), Semester 3: Community Psychology (PSY303), Semester 7: Thinking Through Indian Traditions (PHL305); SOT - Semester 1: Basic & Fundamentals of Biotechnology (BT101), Semester 3: Basic Chemical Engineering (BT104); SOAI - Semester 1: Calculus & Linear Algebra (ABAI1001L), Semester 3: Introduction to BFSI and Fintech (ABAI2107L).",
+    "keywords": [
+      "15 december",
+      "15th december",
+      "december 15",
+      "15 dec",
+      "15-12-2026"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_day_09",
+    "type": "timetable",
+    "text": "Exams on Wednesday, 16 December 2026, 10:00 AM to 12:30 PM: SCDS - Semester 3: Emerging Tools and Applications (CDS208); SOB - Semester 3: Principles of Financial Management (05BBA304 / 05COA304); SOAI - Semester 3: Human-AI Interaction (ABAI2057L).",
+    "keywords": [
+      "16 december",
+      "16th december",
+      "december 16",
+      "16 dec",
+      "16-12-2026"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_day_10",
+    "type": "timetable",
+    "text": "Exams on Thursday, 17 December 2026, 10:00 AM to 12:30 PM: SCDS - Semester 1: Critical Thinking (FND115), Semester 5: Computer Organization and Architecture (CS205), Semester 7: Advanced Programming (CS302); SOL - Semester 1: Economics 1 (SL005), Semester 3: Family Law - I (SL019), Semester 5: Constitutional Law II (SL021), Semester 7: Law of Insurance (SL064), Semester 9: Law of Insurance (SL064); SOB - Semester 1: Critical Thinking (FND115); SAS - Semester 1: Critical Thinking (FND115), Semester 3: Microbiology (BIO302), Semester 3: Psychology Behind Social Media (PSY305), Semester 5: Statistical Computing of Life Sciences (BIO308), Semester 5: Development Economics (ECO303), Semester 5: Psychopathology II (PSY 501); SOT - Semester 1: Critical Thinking (FND115), Semester 3: Microbiology (BIO302); SOAI - Semester 1: Critical Thinking (FND115), Semester 3: Introduction to Digital Healthcare (ABAI2103L).",
+    "keywords": [
+      "17 december",
+      "17th december",
+      "december 17",
+      "17 dec",
+      "17-12-2026"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_day_11",
+    "type": "timetable",
+    "text": "Exams on Friday, 18 December 2026, 10:00 AM to 12:30 PM: SCDS - Semester 3: Foundations of Data Engineering (CDS207); SOB - Semester 1: Fundamentals of Business Organisation and Management (05BBA102), Semester 3: Foundations of Data Engineering (CDS207); SOT - Semester 3: Foundations of Data Engineering (CDS207).",
+    "keywords": [
+      "18 december",
+      "18th december",
+      "december 18",
+      "18 dec",
+      "18-12-2026"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sem_sas_1",
+    "type": "timetable",
+    "text": "SAS Semester 1 (first year) End Semester (Odd) exam timetable, December 2026, all exams 10:00 AM to 12:30 PM: Monday 7 December 2026 - Introduction to Cognitive Neuroscience (NEU101); Wednesday 9 December 2026 - Developmental Psychology I (PSY102); Friday 11 December 2026 - Frontiers of AI (ABAI1009P); Saturday 12 December 2026 - Indian Constitution and Democracy (00VAC101); Tuesday 15 December 2026 - Introduction to Zoology (BIO102); Tuesday 15 December 2026 - Introduction to Psychology (PSY101); Thursday 17 December 2026 - Critical Thinking (FND115).",
+    "keywords": [
+      "sas semester 1",
+      "sas sem 1",
+      "sas first year",
+      "sas 1st year",
+      "sas year 1",
+      "first year",
+      "1st year",
+      "year 1",
+      "semester 1",
+      "sem 1"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sem_sas_3",
+    "type": "timetable",
+    "text": "SAS Semester 3 (second year) End Semester (Odd) exam timetable, December 2026, all exams 10:00 AM to 12:30 PM: Monday 7 December 2026 - Environmental Biotechnology (BT105); Monday 7 December 2026 - Introduction to Research Methodology (PSY302); Wednesday 9 December 2026 - Neurodevelopment (NEU201); Thursday 10 December 2026 - Psychopathology I (PSY301); Friday 11 December 2026 - Modern Indian Economy (EC0212); Friday 11 December 2026 - Neuroanatomy (NEU202); Saturday 12 December 2026 - Operations Research (BUS202); Monday 14 December 2026 - Foundations of Biological Systems (BIO208); Tuesday 15 December 2026 - Basic Chemical Engineering (BT104); Tuesday 15 December 2026 - Community Psychology (PSY303); Thursday 17 December 2026 - Microbiology (BIO302); Thursday 17 December 2026 - Psychology Behind Social Media (PSY305).",
+    "keywords": [
+      "sas semester 3",
+      "sas sem 3",
+      "sas second year",
+      "sas 2nd year",
+      "sas year 2",
+      "second year",
+      "2nd year",
+      "year 2",
+      "semester 3",
+      "sem 3"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sem_sas_5",
+    "type": "timetable",
+    "text": "SAS Semester 5 (third year) End Semester (Odd) exam timetable, December 2026, all exams 10:00 AM to 12:30 PM: Monday 7 December 2026 - Cell Physiology (BIO203); Monday 7 December 2026 - Macroeconomic Theory (ECO302); Monday 7 December 2026 - Counselling Psychology (PSY503); Wednesday 9 December 2026 - Proteins and Enzymes (BIO307); Wednesday 9 December 2026 - Molecular Neuroscience (BT302); Wednesday 9 December 2026 - Introduction to Literature (LIT 101); Wednesday 9 December 2026 - Introduction to Philosophy (PHL101); Thursday 10 December 2026 - Organizational Psychology (PSY502); Friday 11 December 2026 - Applied Biological Sciences (BIO305); Friday 11 December 2026 - Conflicts in Contemporary International Relations (MIN101); Friday 11 December 2026 - Psychiatry and Mood Disorders (NEU301); Saturday 12 December 2026 - Analytical Methods and Instrumentation (BIO400); Monday 14 December 2026 - Ethics (PHIL301); Monday 14 December 2026 - Forensic Psychology (PSY504); Thursday 17 December 2026 - Statistical Computing of Life Sciences (BIO308); Thursday 17 December 2026 - Development Economics (ECO303); Thursday 17 December 2026 - Psychopathology II (PSY 501).",
+    "keywords": [
+      "sas semester 5",
+      "sas sem 5",
+      "sas third year",
+      "sas 3rd year",
+      "sas year 3",
+      "third year",
+      "3rd year",
+      "year 3",
+      "semester 5",
+      "sem 5"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sem_sas_7",
+    "type": "timetable",
+    "text": "SAS Semester 7 (fourth year) End Semester (Odd) exam timetable, December 2026, all exams 10:00 AM to 12:30 PM: Friday 11 December 2026 - Psychiatry and Mood Disorders (NEU301); Tuesday 15 December 2026 - Thinking Through Indian Traditions (PHL305).",
+    "keywords": [
+      "sas semester 7",
+      "sas sem 7",
+      "sas fourth year",
+      "sas 4th year",
+      "sas year 4",
+      "fourth year",
+      "4th year",
+      "year 4",
+      "semester 7",
+      "sem 7"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sem_scds_1",
+    "type": "timetable",
+    "text": "SCDS Semester 1 (first year) End Semester (Odd) exam timetable, December 2026, all exams 10:00 AM to 12:30 PM: Monday 7 December 2026 - Programming in C (CS101); Wednesday 9 December 2026 - Engineering Foundations and Applications (CS108); Friday 11 December 2026 - Frontiers of AI (ABAI1009P); Saturday 12 December 2026 - Indian Constitution and Democracy (00VAC101); Tuesday 15 December 2026 - Applied Mathematics (MATH106); Thursday 17 December 2026 - Critical Thinking (FND115).",
+    "keywords": [
+      "scds semester 1",
+      "scds sem 1",
+      "scds first year",
+      "scds 1st year",
+      "scds year 1",
+      "first year",
+      "1st year",
+      "year 1",
+      "semester 1",
+      "sem 1"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sem_scds_3",
+    "type": "timetable",
+    "text": "SCDS Semester 3 (second year) End Semester (Odd) exam timetable, December 2026, all exams 10:00 AM to 12:30 PM: Tuesday 8 December 2026 - Linear Algebra (MATH103); Thursday 10 December 2026 - Design and Analysis of Algorithms (CS304); Saturday 12 December 2026 - Intelligent Embedded Systems (CS212); Saturday 12 December 2026 - Professional Skills and Career Readiness (MDC202); Monday 14 December 2026 - Web Technology and Internet Programming (CS213); Wednesday 16 December 2026 - Emerging Tools and Applications (CDS208); Friday 18 December 2026 - Foundations of Data Engineering (CDS207).",
+    "keywords": [
+      "scds semester 3",
+      "scds sem 3",
+      "scds second year",
+      "scds 2nd year",
+      "scds year 2",
+      "second year",
+      "2nd year",
+      "year 2",
+      "semester 3",
+      "sem 3"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sem_scds_5",
+    "type": "timetable",
+    "text": "SCDS Semester 5 (third year) End Semester (Odd) exam timetable, December 2026, all exams 10:00 AM to 12:30 PM: Monday 7 December 2026 - Theory of Computation (CS102); Friday 11 December 2026 - Cybersecurity: Fundamental Concepts and Management (CDS203); Saturday 12 December 2026 - Computer Networks (CS208); Monday 14 December 2026 - Forensic Psychology (PSY504); Tuesday 15 December 2026 - Deep Learning (CDS301); Thursday 17 December 2026 - Computer Organization and Architecture (CS205).",
+    "keywords": [
+      "scds semester 5",
+      "scds sem 5",
+      "scds third year",
+      "scds 3rd year",
+      "scds year 3",
+      "third year",
+      "3rd year",
+      "year 3",
+      "semester 5",
+      "sem 5"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sem_scds_7",
+    "type": "timetable",
+    "text": "SCDS Semester 7 (fourth year) End Semester (Odd) exam timetable, December 2026, all exams 10:00 AM to 12:30 PM: Monday 7 December 2026 - Agentic AI & Autonomous Intelligence (CDS405); Friday 11 December 2026 - Software Engineering (CDS206); Saturday 12 December 2026 - TinyML (CDS303); Thursday 17 December 2026 - Advanced Programming (CS302).",
+    "keywords": [
+      "scds semester 7",
+      "scds sem 7",
+      "scds fourth year",
+      "scds 4th year",
+      "scds year 4",
+      "fourth year",
+      "4th year",
+      "year 4",
+      "semester 7",
+      "sem 7"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sem_soai_1",
+    "type": "timetable",
+    "text": "SOAI Semester 1 (first year) End Semester (Odd) exam timetable, December 2026, all exams 10:00 AM to 12:30 PM: Monday 7 December 2026 - Introduction to Programming Concepts in C (ABAI1007L); Friday 11 December 2026 - Frontiers of AI (ABAI1009P); Saturday 12 December 2026 - Indian Constitution and Democracy (00VAC101); Tuesday 15 December 2026 - Calculus & Linear Algebra (ABAI1001L); Thursday 17 December 2026 - Critical Thinking (FND115).",
+    "keywords": [
+      "soai semester 1",
+      "soai sem 1",
+      "soai first year",
+      "soai 1st year",
+      "soai year 1",
+      "first year",
+      "1st year",
+      "year 1",
+      "semester 1",
+      "sem 1"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sem_soai_3",
+    "type": "timetable",
+    "text": "SOAI Semester 3 (second year) End Semester (Odd) exam timetable, December 2026, all exams 10:00 AM to 12:30 PM: Monday 7 December 2026 - Frontiers of ML (ABAI2005L); Tuesday 8 December 2026 - Differential Equations (ABAI1002L); Wednesday 9 December 2026 - Image Processing (ABAI2010L); Friday 11 December 2026 - Discrete Mathematics & Set Theory (ABAI2001L); Tuesday 15 December 2026 - Introduction to BFSI and Fintech (ABAI2107L); Wednesday 16 December 2026 - Human-AI Interaction (ABAI2057L); Thursday 17 December 2026 - Introduction to Digital Healthcare (ABAI2103L).",
+    "keywords": [
+      "soai semester 3",
+      "soai sem 3",
+      "soai second year",
+      "soai 2nd year",
+      "soai year 2",
+      "second year",
+      "2nd year",
+      "year 2",
+      "semester 3",
+      "sem 3"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sem_sob_1",
+    "type": "timetable",
+    "text": "SOB Semester 1 (first year) End Semester (Odd) exam timetable, December 2026, all exams 10:00 AM to 12:30 PM: Wednesday 9 December 2026 - Introduction to Financial Accounting (05BBA103); Friday 11 December 2026 - Frontiers of AI (ABAI1009P); Saturday 12 December 2026 - Indian Constitution and Democracy (00VAC101); Tuesday 15 December 2026 - Business Mathematics and Statistics (05BBA101); Thursday 17 December 2026 - Critical Thinking (FND115); Friday 18 December 2026 - Fundamentals of Business Organisation and Management (05BBA102).",
+    "keywords": [
+      "sob semester 1",
+      "sob sem 1",
+      "sob first year",
+      "sob 1st year",
+      "sob year 1",
+      "first year",
+      "1st year",
+      "year 1",
+      "semester 1",
+      "sem 1"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sem_sob_3",
+    "type": "timetable",
+    "text": "SOB Semester 3 (second year) End Semester (Odd) exam timetable, December 2026, all exams 10:00 AM to 12:30 PM: Monday 7 December 2026 - Corporate & Business Law (05BBA303 / 05COA303); Wednesday 9 December 2026 - Human Resource Management (05BBA302 / 05COA302); Saturday 12 December 2026 - Operations Research (BUS202); Monday 14 December 2026 - Financial Reporting and Analysis (05COA301); Tuesday 15 December 2026 - Fintech - Introduction to BFSI and Fintech (ABAI2107L); Wednesday 16 December 2026 - Principles of Financial Management (05BBA304 / 05COA304); Friday 18 December 2026 - Foundations of Data Engineering (CDS207).",
+    "keywords": [
+      "sob semester 3",
+      "sob sem 3",
+      "sob second year",
+      "sob 2nd year",
+      "sob year 2",
+      "second year",
+      "2nd year",
+      "year 2",
+      "semester 3",
+      "sem 3"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sem_sol_1",
+    "type": "timetable",
+    "text": "SOL Semester 1 (first year) End Semester (Odd) exam timetable, December 2026, all exams 10:00 AM to 12:30 PM: Monday 7 December 2026 - Legal Methods (SL001); Wednesday 9 December 2026 - Law of Torts (SL002); Friday 11 December 2026 - Introduction to International Relations (SL003); Saturday 12 December 2026 - English I (SL006); Tuesday 15 December 2026 - Psychology I- Introduction to Psychology (SL004); Thursday 17 December 2026 - Economics 1 (SL005).",
+    "keywords": [
+      "sol semester 1",
+      "sol sem 1",
+      "sol first year",
+      "sol 1st year",
+      "sol year 1",
+      "first year",
+      "1st year",
+      "year 1",
+      "semester 1",
+      "sem 1"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sem_sol_3",
+    "type": "timetable",
+    "text": "SOL Semester 3 (second year) End Semester (Odd) exam timetable, December 2026, all exams 10:00 AM to 12:30 PM: Monday 7 December 2026 - Law of Contract - II (SL014); Wednesday 9 December 2026 - Constitutional Law 1 (SL015); Friday 11 December 2026 - Political Science 3 (SL016); Saturday 12 December 2026 - Economics 3 (SL018); Tuesday 15 December 2026 - Psychology III -Community Psychology (SL017); Thursday 17 December 2026 - Family Law - I (SL019).",
+    "keywords": [
+      "sol semester 3",
+      "sol sem 3",
+      "sol second year",
+      "sol 2nd year",
+      "sol year 2",
+      "second year",
+      "2nd year",
+      "year 2",
+      "semester 3",
+      "sem 3"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sem_sol_5",
+    "type": "timetable",
+    "text": "SOL Semester 5 (third year) End Semester (Odd) exam timetable, December 2026, all exams 10:00 AM to 12:30 PM: Monday 7 December 2026 - Company Law (SL023); Wednesday 9 December 2026 - Property Law (SL032); Saturday 12 December 2026 - Human Rights and Duties (SL057); Tuesday 15 December 2026 - Law of Evidence (SL033); Thursday 17 December 2026 - Constitutional Law II (SL021).",
+    "keywords": [
+      "sol semester 5",
+      "sol sem 5",
+      "sol third year",
+      "sol 3rd year",
+      "sol year 3",
+      "third year",
+      "3rd year",
+      "year 3",
+      "semester 5",
+      "sem 5"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sem_sol_7",
+    "type": "timetable",
+    "text": "SOL Semester 7 (fourth year) End Semester (Odd) exam timetable, December 2026, all exams 10:00 AM to 12:30 PM: Monday 7 December 2026 - Competition Law and Policy (SL082); Wednesday 9 December 2026 - Securities Law (SL062); Friday 11 December 2026 - Interpretation of Statutes (SL035); Saturday 12 December 2026 - Human Rights and Duties (SL057); Tuesday 15 December 2026 - Cyber Laws (SL045); Thursday 17 December 2026 - Law of Insurance (SL064).",
+    "keywords": [
+      "sol semester 7",
+      "sol sem 7",
+      "sol fourth year",
+      "sol 4th year",
+      "sol year 4",
+      "fourth year",
+      "4th year",
+      "year 4",
+      "semester 7",
+      "sem 7"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sem_sol_9",
+    "type": "timetable",
+    "text": "SOL Semester 9 (fifth year) End Semester (Odd) exam timetable, December 2026, all exams 10:00 AM to 12:30 PM: Friday 11 December 2026 - Media Laws (SL046); Tuesday 15 December 2026 - Cyber Laws (SL045); Thursday 17 December 2026 - Law of Insurance (SL064).",
+    "keywords": [
+      "sol semester 9",
+      "sol sem 9",
+      "sol fifth year",
+      "sol 5th year",
+      "sol year 5",
+      "fifth year",
+      "5th year",
+      "year 5",
+      "semester 9",
+      "sem 9"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sem_sot_1",
+    "type": "timetable",
+    "text": "SOT Semester 1 (first year) End Semester (Odd) exam timetable, December 2026, all exams 10:00 AM to 12:30 PM: Monday 7 December 2026 - General Mathematics (MATH100A); Wednesday 9 December 2026 - Basics of Chemistry (BT102); Friday 11 December 2026 - Frontiers of AI (ABAI1009P); Saturday 12 December 2026 - Indian Constitution and Democracy (00VAC101); Tuesday 15 December 2026 - Basic & Fundamentals of Biotechnology (BT101); Thursday 17 December 2026 - Critical Thinking (FND115).",
+    "keywords": [
+      "sot semester 1",
+      "sot sem 1",
+      "sot first year",
+      "sot 1st year",
+      "sot year 1",
+      "first year",
+      "1st year",
+      "year 1",
+      "semester 1",
+      "sem 1"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sem_sot_3",
+    "type": "timetable",
+    "text": "SOT Semester 3 (second year) End Semester (Odd) exam timetable, December 2026, all exams 10:00 AM to 12:30 PM: Monday 7 December 2026 - Environmental Biotechnology (BT105); Friday 11 December 2026 - Neuroanatomy (NEU202); Saturday 12 December 2026 - Operations Research (BUS202); Monday 14 December 2026 - Foundations of Biological Systems (BIO208); Tuesday 15 December 2026 - Basic Chemical Engineering (BT104); Thursday 17 December 2026 - Microbiology (BIO302); Friday 18 December 2026 - Foundations of Data Engineering (CDS207).",
+    "keywords": [
+      "sot semester 3",
+      "sot sem 3",
+      "sot second year",
+      "sot 2nd year",
+      "sot year 2",
+      "second year",
+      "2nd year",
+      "year 2",
+      "semester 3",
+      "sem 3"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_001",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Programming in C (CS101) is on Monday, 7 December 2026, 10:00 AM to 12:30 PM. It is for: SCDS Semester 1 (first year).",
+    "keywords": [
+      "programming in c",
+      "cs101"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_002",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Legal Methods (SL001) is on Monday, 7 December 2026, 10:00 AM to 12:30 PM. It is for: SOL Semester 1 (first year).",
+    "keywords": [
+      "legal methods",
+      "sl001"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_003",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Corporate & Business Law (05BBA303 / 05COA303) is on Monday, 7 December 2026, 10:00 AM to 12:30 PM. It is for: SOB Semester 3 (second year).",
+    "keywords": [
+      "corporate & business law",
+      "05bba303",
+      "05coa303"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_004",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Introduction to Cognitive Neuroscience (NEU101) is on Monday, 7 December 2026, 10:00 AM to 12:30 PM. It is for: SAS Semester 1 (first year).",
+    "keywords": [
+      "introduction to cognitive neuroscience",
+      "neu101"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_005",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for General Mathematics (MATH100A) is on Monday, 7 December 2026, 10:00 AM to 12:30 PM. It is for: SOT Semester 1 (first year).",
+    "keywords": [
+      "general mathematics",
+      "math100a"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_006",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Introduction to Programming Concepts in C (ABAI1007L) is on Monday, 7 December 2026, 10:00 AM to 12:30 PM. It is for: SOAI Semester 1 (first year).",
+    "keywords": [
+      "introduction to programming concepts in c",
+      "abai1007l"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_007",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Theory of Computation (CS102) is on Monday, 7 December 2026, 10:00 AM to 12:30 PM. It is for: SCDS Semester 5 (third year).",
+    "keywords": [
+      "theory of computation",
+      "cs102"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_008",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Law of Contract - II (SL014) is on Monday, 7 December 2026, 10:00 AM to 12:30 PM. It is for: SOL Semester 3 (second year).",
+    "keywords": [
+      "law of contract - ii",
+      "sl014"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_009",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Environmental Biotechnology (BT105) is on Monday, 7 December 2026, 10:00 AM to 12:30 PM. It is for: SAS Semester 3 (second year); SOT Semester 3 (second year).",
+    "keywords": [
+      "environmental biotechnology",
+      "bt105"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_010",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Frontiers of ML (ABAI2005L) is on Monday, 7 December 2026, 10:00 AM to 12:30 PM. It is for: SOAI Semester 3 (second year).",
+    "keywords": [
+      "frontiers of ml",
+      "abai2005l"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_011",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Agentic AI & Autonomous Intelligence (CDS405) is on Monday, 7 December 2026, 10:00 AM to 12:30 PM. It is for: SCDS Semester 7 (fourth year).",
+    "keywords": [
+      "agentic ai & autonomous intelligence",
+      "cds405"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_012",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Company Law (SL023) is on Monday, 7 December 2026, 10:00 AM to 12:30 PM. It is for: SOL Semester 5 (third year).",
+    "keywords": [
+      "company law",
+      "sl023"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_013",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Introduction to Research Methodology (PSY302) is on Monday, 7 December 2026, 10:00 AM to 12:30 PM. It is for: SAS Semester 3 (second year).",
+    "keywords": [
+      "introduction to research methodology",
+      "psy302"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_014",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Competition Law and Policy (SL082) is on Monday, 7 December 2026, 10:00 AM to 12:30 PM. It is for: SOL Semester 7 (fourth year).",
+    "keywords": [
+      "competition law and policy",
+      "sl082"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_015",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Cell Physiology (BIO203) is on Monday, 7 December 2026, 10:00 AM to 12:30 PM. It is for: SAS Semester 5 (third year).",
+    "keywords": [
+      "cell physiology",
+      "bio203"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_016",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Macroeconomic Theory (ECO302) is on Monday, 7 December 2026, 10:00 AM to 12:30 PM. It is for: SAS Semester 5 (third year).",
+    "keywords": [
+      "macroeconomic theory",
+      "eco302"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_017",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Counselling Psychology (PSY503) is on Monday, 7 December 2026, 10:00 AM to 12:30 PM. It is for: SAS Semester 5 (third year).",
+    "keywords": [
+      "counselling psychology",
+      "psy503"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_018",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Linear Algebra (MATH103) is on Tuesday, 8 December 2026, 10:00 AM to 12:30 PM. It is for: SCDS Semester 3 (second year).",
+    "keywords": [
+      "linear algebra",
+      "math103"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_019",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Differential Equations (ABAI1002L) is on Tuesday, 8 December 2026, 10:00 AM to 12:30 PM. It is for: SOAI Semester 3 (second year).",
+    "keywords": [
+      "differential equations",
+      "abai1002l"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_020",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Engineering Foundations and Applications (CS108) is on Wednesday, 9 December 2026, 10:00 AM to 12:30 PM. It is for: SCDS Semester 1 (first year).",
+    "keywords": [
+      "engineering foundations and applications",
+      "cs108"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_021",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Law of Torts (SL002) is on Wednesday, 9 December 2026, 10:00 AM to 12:30 PM. It is for: SOL Semester 1 (first year).",
+    "keywords": [
+      "law of torts",
+      "sl002"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_022",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Introduction to Financial Accounting (05BBA103) is on Wednesday, 9 December 2026, 10:00 AM to 12:30 PM. It is for: SOB Semester 1 (first year).",
+    "keywords": [
+      "introduction to financial accounting",
+      "05bba103"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_023",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Developmental Psychology I (PSY102) is on Wednesday, 9 December 2026, 10:00 AM to 12:30 PM. It is for: SAS Semester 1 (first year).",
+    "keywords": [
+      "developmental psychology i",
+      "psy102"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_024",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Basics of Chemistry (BT102) is on Wednesday, 9 December 2026, 10:00 AM to 12:30 PM. It is for: SOT Semester 1 (first year).",
+    "keywords": [
+      "basics of chemistry",
+      "bt102"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_025",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Image Processing (ABAI2010L) is on Wednesday, 9 December 2026, 10:00 AM to 12:30 PM. It is for: SOAI Semester 3 (second year).",
+    "keywords": [
+      "image processing",
+      "abai2010l"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_026",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Constitutional Law 1 (SL015) is on Wednesday, 9 December 2026, 10:00 AM to 12:30 PM. It is for: SOL Semester 3 (second year).",
+    "keywords": [
+      "constitutional law 1",
+      "sl015"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_027",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Human Resource Management (05BBA302 / 05COA302) is on Wednesday, 9 December 2026, 10:00 AM to 12:30 PM. It is for: SOB Semester 3 (second year).",
+    "keywords": [
+      "human resource management",
+      "05bba302",
+      "05coa302"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_028",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Neurodevelopment (NEU201) is on Wednesday, 9 December 2026, 10:00 AM to 12:30 PM. It is for: SAS Semester 3 (second year).",
+    "keywords": [
+      "neurodevelopment",
+      "neu201"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_029",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Property Law (SL032) is on Wednesday, 9 December 2026, 10:00 AM to 12:30 PM. It is for: SOL Semester 5 (third year).",
+    "keywords": [
+      "property law",
+      "sl032"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_030",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Proteins and Enzymes (BIO307) is on Wednesday, 9 December 2026, 10:00 AM to 12:30 PM. It is for: SAS Semester 5 (third year).",
+    "keywords": [
+      "proteins and enzymes",
+      "bio307"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_031",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Securities Law (SL062) is on Wednesday, 9 December 2026, 10:00 AM to 12:30 PM. It is for: SOL Semester 7 (fourth year).",
+    "keywords": [
+      "securities law",
+      "sl062"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_032",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Molecular Neuroscience (BT302) is on Wednesday, 9 December 2026, 10:00 AM to 12:30 PM. It is for: SAS Semester 5 (third year).",
+    "keywords": [
+      "molecular neuroscience",
+      "bt302"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_033",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Introduction to Literature (LIT 101) is on Wednesday, 9 December 2026, 10:00 AM to 12:30 PM. It is for: SAS Semester 5 (third year).",
+    "keywords": [
+      "introduction to literature",
+      "lit 101"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_034",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Introduction to Philosophy (PHL101) is on Wednesday, 9 December 2026, 10:00 AM to 12:30 PM. It is for: SAS Semester 5 (third year).",
+    "keywords": [
+      "introduction to philosophy",
+      "phl101"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_035",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Design and Analysis of Algorithms (CS304) is on Thursday, 10 December 2026, 10:00 AM to 12:30 PM. It is for: SCDS Semester 3 (second year).",
+    "keywords": [
+      "design and analysis of algorithms",
+      "cs304"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_036",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Psychopathology I (PSY301) is on Thursday, 10 December 2026, 10:00 AM to 12:30 PM. It is for: SAS Semester 3 (second year).",
+    "keywords": [
+      "psychopathology i",
+      "psy301"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_037",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Organizational Psychology (PSY502) is on Thursday, 10 December 2026, 10:00 AM to 12:30 PM. It is for: SAS Semester 5 (third year).",
+    "keywords": [
+      "organizational psychology",
+      "psy502"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_038",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Frontiers of AI (ABAI1009P) is on Friday, 11 December 2026, 10:00 AM to 12:30 PM. It is for: SCDS Semester 1 (first year); SOB Semester 1 (first year); SAS Semester 1 (first year); SOT Semester 1 (first year); SOAI Semester 1 (first year).",
+    "keywords": [
+      "frontiers of ai",
+      "abai1009p"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_039",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Introduction to International Relations (SL003) is on Friday, 11 December 2026, 10:00 AM to 12:30 PM. It is for: SOL Semester 1 (first year).",
+    "keywords": [
+      "introduction to international relations",
+      "sl003"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_040",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Cybersecurity: Fundamental Concepts and Management (CDS203) is on Friday, 11 December 2026, 10:00 AM to 12:30 PM. It is for: SCDS Semester 5 (third year).",
+    "keywords": [
+      "cybersecurity: fundamental concepts and management",
+      "cds203"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_041",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Political Science 3 (SL016) is on Friday, 11 December 2026, 10:00 AM to 12:30 PM. It is for: SOL Semester 3 (second year).",
+    "keywords": [
+      "political science 3",
+      "sl016"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_042",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Modern Indian Economy (EC0212) is on Friday, 11 December 2026, 10:00 AM to 12:30 PM. It is for: SAS Semester 3 (second year).",
+    "keywords": [
+      "modern indian economy",
+      "ec0212"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_043",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Neuroanatomy (NEU202) is on Friday, 11 December 2026, 10:00 AM to 12:30 PM. It is for: SOT Semester 3 (second year); SAS Semester 3 (second year).",
+    "keywords": [
+      "neuroanatomy",
+      "neu202"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_044",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Discrete Mathematics & Set Theory (ABAI2001L) is on Friday, 11 December 2026, 10:00 AM to 12:30 PM. It is for: SOAI Semester 3 (second year).",
+    "keywords": [
+      "discrete mathematics & set theory",
+      "abai2001l"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_045",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Software Engineering (CDS206) is on Friday, 11 December 2026, 10:00 AM to 12:30 PM. It is for: SCDS Semester 7 (fourth year).",
+    "keywords": [
+      "software engineering",
+      "cds206"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_046",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Interpretation of Statutes (SL035) is on Friday, 11 December 2026, 10:00 AM to 12:30 PM. It is for: SOL Semester 7 (fourth year).",
+    "keywords": [
+      "interpretation of statutes",
+      "sl035"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_047",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Media Laws (SL046) is on Friday, 11 December 2026, 10:00 AM to 12:30 PM. It is for: SOL Semester 9 (fifth year).",
+    "keywords": [
+      "media laws",
+      "sl046"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_048",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Applied Biological Sciences (BIO305) is on Friday, 11 December 2026, 10:00 AM to 12:30 PM. It is for: SAS Semester 5 (third year).",
+    "keywords": [
+      "applied biological sciences",
+      "bio305"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_049",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Conflicts in Contemporary International Relations (MIN101) is on Friday, 11 December 2026, 10:00 AM to 12:30 PM. It is for: SAS Semester 5 (third year).",
+    "keywords": [
+      "conflicts in contemporary international relations",
+      "min101"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_050",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Psychiatry and Mood Disorders (NEU301) is on Friday, 11 December 2026, 10:00 AM to 12:30 PM. It is for: SAS Semester 5 (third year); SAS Semester 7 (fourth year).",
+    "keywords": [
+      "psychiatry and mood disorders",
+      "neu301"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_051",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Indian Constitution and Democracy (00VAC101) is on Saturday, 12 December 2026, 10:00 AM to 12:30 PM. It is for: SCDS Semester 1 (first year); SOB Semester 1 (first year); SAS Semester 1 (first year); SOT Semester 1 (first year); SOAI Semester 1 (first year).",
+    "keywords": [
+      "indian constitution and democracy",
+      "00vac101"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_052",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Intelligent Embedded Systems (CS212) is on Saturday, 12 December 2026, 10:00 AM to 12:30 PM. It is for: SCDS Semester 3 (second year).",
+    "keywords": [
+      "intelligent embedded systems",
+      "cs212"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_053",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Professional Skills and Career Readiness (MDC202) is on Saturday, 12 December 2026, 10:00 AM to 12:30 PM. It is for: SCDS Semester 3 (second year).",
+    "keywords": [
+      "professional skills and career readiness",
+      "mdc202"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_054",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Computer Networks (CS208) is on Saturday, 12 December 2026, 10:00 AM to 12:30 PM. It is for: SCDS Semester 5 (third year).",
+    "keywords": [
+      "computer networks",
+      "cs208"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_055",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for TinyML (CDS303) is on Saturday, 12 December 2026, 10:00 AM to 12:30 PM. It is for: SCDS Semester 7 (fourth year).",
+    "keywords": [
+      "tinyml",
+      "cds303"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_056",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for English I (SL006) is on Saturday, 12 December 2026, 10:00 AM to 12:30 PM. It is for: SOL Semester 1 (first year).",
+    "keywords": [
+      "english i",
+      "sl006"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_057",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Economics 3 (SL018) is on Saturday, 12 December 2026, 10:00 AM to 12:30 PM. It is for: SOL Semester 3 (second year).",
+    "keywords": [
+      "economics 3",
+      "sl018"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_058",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Human Rights and Duties (SL057) is on Saturday, 12 December 2026, 10:00 AM to 12:30 PM. It is for: SOL Semester 5 (third year); SOL Semester 7 (fourth year).",
+    "keywords": [
+      "human rights and duties",
+      "sl057"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_059",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Operations Research (BUS202) is on Saturday, 12 December 2026, 10:00 AM to 12:30 PM. It is for: SOB Semester 3 (second year); SAS Semester 3 (second year); SOT Semester 3 (second year).",
+    "keywords": [
+      "operations research",
+      "bus202"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_060",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Analytical Methods and Instrumentation (BIO400) is on Saturday, 12 December 2026, 10:00 AM to 12:30 PM. It is for: SAS Semester 5 (third year).",
+    "keywords": [
+      "analytical methods and instrumentation",
+      "bio400"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_061",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Web Technology and Internet Programming (CS213) is on Monday, 14 December 2026, 10:00 AM to 12:30 PM. It is for: SCDS Semester 3 (second year).",
+    "keywords": [
+      "web technology and internet programming",
+      "cs213"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_062",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Forensic Psychology (PSY504) is on Monday, 14 December 2026, 10:00 AM to 12:30 PM. It is for: SCDS Semester 5 (third year); SAS Semester 5 (third year).",
+    "keywords": [
+      "forensic psychology",
+      "psy504"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_063",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Financial Reporting and Analysis (05COA301) is on Monday, 14 December 2026, 10:00 AM to 12:30 PM. It is for: SOB Semester 3 (second year).",
+    "keywords": [
+      "financial reporting and analysis",
+      "05coa301"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_064",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Foundations of Biological Systems (BIO208) is on Monday, 14 December 2026, 10:00 AM to 12:30 PM. It is for: SAS Semester 3 (second year); SOT Semester 3 (second year).",
+    "keywords": [
+      "foundations of biological systems",
+      "bio208"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_065",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Ethics (PHIL301) is on Monday, 14 December 2026, 10:00 AM to 12:30 PM. It is for: SAS Semester 5 (third year).",
+    "keywords": [
+      "ethics",
+      "phil301"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_066",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Applied Mathematics (MATH106) is on Tuesday, 15 December 2026, 10:00 AM to 12:30 PM. It is for: SCDS Semester 1 (first year).",
+    "keywords": [
+      "applied mathematics",
+      "math106"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_067",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Deep Learning (CDS301) is on Tuesday, 15 December 2026, 10:00 AM to 12:30 PM. It is for: SCDS Semester 5 (third year).",
+    "keywords": [
+      "deep learning",
+      "cds301"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_068",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Psychology I- Introduction to Psychology (SL004) is on Tuesday, 15 December 2026, 10:00 AM to 12:30 PM. It is for: SOL Semester 1 (first year).",
+    "keywords": [
+      "psychology i- introduction to psychology",
+      "sl004"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_069",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Psychology III -Community Psychology (SL017) is on Tuesday, 15 December 2026, 10:00 AM to 12:30 PM. It is for: SOL Semester 3 (second year).",
+    "keywords": [
+      "psychology iii -community psychology",
+      "sl017"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_070",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Law of Evidence (SL033) is on Tuesday, 15 December 2026, 10:00 AM to 12:30 PM. It is for: SOL Semester 5 (third year).",
+    "keywords": [
+      "law of evidence",
+      "sl033"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_071",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Cyber Laws (SL045) is on Tuesday, 15 December 2026, 10:00 AM to 12:30 PM. It is for: SOL Semester 7 (fourth year); SOL Semester 9 (fifth year).",
+    "keywords": [
+      "cyber laws",
+      "sl045"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_072",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Business Mathematics and Statistics (05BBA101) is on Tuesday, 15 December 2026, 10:00 AM to 12:30 PM. It is for: SOB Semester 1 (first year).",
+    "keywords": [
+      "business mathematics and statistics",
+      "05bba101"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_073",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Fintech - Introduction to BFSI and Fintech (ABAI2107L) is on Tuesday, 15 December 2026, 10:00 AM to 12:30 PM. It is for: SOB Semester 3 (second year); SOAI Semester 3 (second year).",
+    "keywords": [
+      "fintech - introduction to bfsi and fintech",
+      "introduction to bfsi and fintech",
+      "abai2107l"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_074",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Introduction to Zoology (BIO102) is on Tuesday, 15 December 2026, 10:00 AM to 12:30 PM. It is for: SAS Semester 1 (first year).",
+    "keywords": [
+      "introduction to zoology",
+      "bio102"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_075",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Introduction to Psychology (PSY101) is on Tuesday, 15 December 2026, 10:00 AM to 12:30 PM. It is for: SAS Semester 1 (first year).",
+    "keywords": [
+      "introduction to psychology",
+      "psy101"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_076",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Basic Chemical Engineering (BT104) is on Tuesday, 15 December 2026, 10:00 AM to 12:30 PM. It is for: SAS Semester 3 (second year); SOT Semester 3 (second year).",
+    "keywords": [
+      "basic chemical engineering",
+      "bt104"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_077",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Community Psychology (PSY303) is on Tuesday, 15 December 2026, 10:00 AM to 12:30 PM. It is for: SAS Semester 3 (second year).",
+    "keywords": [
+      "community psychology",
+      "psy303"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_078",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Thinking Through Indian Traditions (PHL305) is on Tuesday, 15 December 2026, 10:00 AM to 12:30 PM. It is for: SAS Semester 7 (fourth year).",
+    "keywords": [
+      "thinking through indian traditions",
+      "phl305"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_079",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Basic & Fundamentals of Biotechnology (BT101) is on Tuesday, 15 December 2026, 10:00 AM to 12:30 PM. It is for: SOT Semester 1 (first year).",
+    "keywords": [
+      "basic & fundamentals of biotechnology",
+      "bt101"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_080",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Calculus & Linear Algebra (ABAI1001L) is on Tuesday, 15 December 2026, 10:00 AM to 12:30 PM. It is for: SOAI Semester 1 (first year).",
+    "keywords": [
+      "calculus & linear algebra",
+      "abai1001l"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_081",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Emerging Tools and Applications (CDS208) is on Wednesday, 16 December 2026, 10:00 AM to 12:30 PM. It is for: SCDS Semester 3 (second year).",
+    "keywords": [
+      "emerging tools and applications",
+      "cds208"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_082",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Principles of Financial Management (05BBA304 / 05COA304) is on Wednesday, 16 December 2026, 10:00 AM to 12:30 PM. It is for: SOB Semester 3 (second year).",
+    "keywords": [
+      "principles of financial management",
+      "05bba304",
+      "05coa304"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_083",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Human-AI Interaction (ABAI2057L) is on Wednesday, 16 December 2026, 10:00 AM to 12:30 PM. It is for: SOAI Semester 3 (second year).",
+    "keywords": [
+      "human-ai interaction",
+      "abai2057l"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_084",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Critical Thinking (FND115) is on Thursday, 17 December 2026, 10:00 AM to 12:30 PM. It is for: SCDS Semester 1 (first year); SOB Semester 1 (first year); SAS Semester 1 (first year); SOT Semester 1 (first year); SOAI Semester 1 (first year).",
+    "keywords": [
+      "critical thinking",
+      "fnd115"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_085",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Computer Organization and Architecture (CS205) is on Thursday, 17 December 2026, 10:00 AM to 12:30 PM. It is for: SCDS Semester 5 (third year).",
+    "keywords": [
+      "computer organization and architecture",
+      "cs205"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_086",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Advanced Programming (CS302) is on Thursday, 17 December 2026, 10:00 AM to 12:30 PM. It is for: SCDS Semester 7 (fourth year).",
+    "keywords": [
+      "advanced programming",
+      "cs302"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_087",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Economics 1 (SL005) is on Thursday, 17 December 2026, 10:00 AM to 12:30 PM. It is for: SOL Semester 1 (first year).",
+    "keywords": [
+      "economics 1",
+      "sl005"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_088",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Family Law - I (SL019) is on Thursday, 17 December 2026, 10:00 AM to 12:30 PM. It is for: SOL Semester 3 (second year).",
+    "keywords": [
+      "family law - i",
+      "sl019"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_089",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Constitutional Law II (SL021) is on Thursday, 17 December 2026, 10:00 AM to 12:30 PM. It is for: SOL Semester 5 (third year).",
+    "keywords": [
+      "constitutional law ii",
+      "sl021"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_090",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Law of Insurance (SL064) is on Thursday, 17 December 2026, 10:00 AM to 12:30 PM. It is for: SOL Semester 7 (fourth year); SOL Semester 9 (fifth year).",
+    "keywords": [
+      "law of insurance",
+      "sl064"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_091",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Microbiology (BIO302) is on Thursday, 17 December 2026, 10:00 AM to 12:30 PM. It is for: SAS Semester 3 (second year); SOT Semester 3 (second year).",
+    "keywords": [
+      "microbiology",
+      "bio302"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_092",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Psychology Behind Social Media (PSY305) is on Thursday, 17 December 2026, 10:00 AM to 12:30 PM. It is for: SAS Semester 3 (second year).",
+    "keywords": [
+      "psychology behind social media",
+      "psy305"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_093",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Statistical Computing of Life Sciences (BIO308) is on Thursday, 17 December 2026, 10:00 AM to 12:30 PM. It is for: SAS Semester 5 (third year).",
+    "keywords": [
+      "statistical computing of life sciences",
+      "bio308"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_094",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Development Economics (ECO303) is on Thursday, 17 December 2026, 10:00 AM to 12:30 PM. It is for: SAS Semester 5 (third year).",
+    "keywords": [
+      "development economics",
+      "eco303"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_095",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Psychopathology II (PSY 501) is on Thursday, 17 December 2026, 10:00 AM to 12:30 PM. It is for: SAS Semester 5 (third year).",
+    "keywords": [
+      "psychopathology ii",
+      "psy 501"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_096",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Introduction to Digital Healthcare (ABAI2103L) is on Thursday, 17 December 2026, 10:00 AM to 12:30 PM. It is for: SOAI Semester 3 (second year).",
+    "keywords": [
+      "introduction to digital healthcare",
+      "abai2103l"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_097",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Foundations of Data Engineering (CDS207) is on Friday, 18 December 2026, 10:00 AM to 12:30 PM. It is for: SCDS Semester 3 (second year); SOB Semester 3 (second year); SOT Semester 3 (second year).",
+    "keywords": [
+      "foundations of data engineering",
+      "cds207"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  },
+  {
+    "id": "exam_sub_098",
+    "type": "timetable",
+    "text": "The End Semester (Odd) exam for Fundamentals of Business Organisation and Management (05BBA102) is on Friday, 18 December 2026, 10:00 AM to 12:30 PM. It is for: SOB Semester 1 (first year).",
+    "keywords": [
+      "fundamentals of business organisation and management",
+      "05bba102"
+    ],
+    "source": "End Semester (Odd) Examination Timetable, December 2026 (official PDF)"
+  }
+]

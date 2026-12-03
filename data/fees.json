@@ -1,0 +1,28 @@
+[
+  {
+    "id": "fee_001",
+    "type": "fees",
+    "text": "The last date to pay the semester tuition fee without a late charge is 15 December 2026. A late fee of Rs. 500 per week applies after this date.",
+    "keywords": [
+      "fee deadline",
+      "last date fee",
+      "tuition fee",
+      "fee due",
+      "fee payment",
+      "late fee"
+    ],
+    "source": "SAMPLE - REPLACE WITH REAL DATA"
+  },
+  {
+    "id": "fee_002",
+    "type": "fees",
+    "text": "Fees can be paid online through the student portal or at the Accounts Office in the Central Block, Room 004.",
+    "keywords": [
+      "pay fees",
+      "fee payment",
+      "accounts office",
+      "how to pay"
+    ],
+    "source": "SAMPLE - REPLACE WITH REAL DATA"
+  }
+]

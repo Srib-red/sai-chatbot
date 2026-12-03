@@ -1,0 +1,116 @@
+id,session,category,split,question,expected,gold_ids,notes
+1,,answerable,dev,When is the Frontiers of ML exam?,7 December/December 7/7th December,exam_sub_010,subject by name
+2,,answerable,test,When is the Psychopathology II exam?,17 December/December 17/17th December,exam_sub_095,subject by name
+3,,answerable,test,When is the Psychopathology I exam?,10 December/December 10/10th December,exam_sub_036,subject by name
+4,,answerable,test,When is the Computer Organization and Architecture exam?,17 December/December 17/17th December,exam_sub_085,subject by name
+5,,answerable,dev,When is the Cybersecurity: Fundamental Concepts and Management exam?,11 December/December 11/11th December,exam_sub_040,subject by name
+6,,answerable,test,When is the Ethics exam?,14 December/December 14/14th December,exam_sub_065,subject by name
+7,,answerable,test,When is the Forensic Psychology exam?,14 December/December 14/14th December,exam_sub_062,subject by name
+8,,answerable,test,When is the English I exam?,12 December/December 12/12th December,exam_sub_056,subject by name
+9,,answerable,test,When is the Introduction to Psychology exam?,15 December/December 15/15th December,exam_sub_075,subject by name
+10,,answerable,test,When is the Organizational Psychology exam?,10 December/December 10/10th December,exam_sub_037,subject by name
+11,,answerable,dev,When is the Family Law - I exam?,17 December/December 17/17th December,exam_sub_088,subject by name
+12,,answerable,test,When is the Introduction to Research Methodology exam?,7 December/December 7/7th December,exam_sub_013,subject by name
+13,,answerable,test,exam date for PSY305,17 December/December 17/17th December,exam_sub_092,subject by code
+14,,answerable,test,exam date for ABAI2010L,9 December/December 9/9th December,exam_sub_025,subject by code
+15,,answerable,test,exam date for BIO302,17 December/December 17/17th December,exam_sub_091,subject by code
+16,,answerable,test,exam date for CS302,17 December/December 17/17th December,exam_sub_086,subject by code
+17,,answerable,test,exam date for SL057,12 December/December 12/12th December,exam_sub_058,subject by code
+18,,answerable,test,exam date for CS212,12 December/December 12/12th December,exam_sub_052,subject by code
+19,,answerable,test,When is Statistical Computing of Life Sciences for SAS semester 5?,17 December/December 17/17th December,exam_sub_093,subject with school+sem
+20,,answerable,test,When is General Mathematics for SOT semester 1?,7 December/December 7/7th December,exam_sub_005,subject with school+sem
+21,,answerable,test,When is Macroeconomic Theory for SAS semester 5?,7 December/December 7/7th December,exam_sub_016,subject with school+sem
+22,,answerable,test,When is Applied Biological Sciences for SAS semester 5?,11 December/December 11/11th December,exam_sub_048,subject with school+sem
+23,,answerable,test,When is Environmental Biotechnology for SAS semester 3?,7 December/December 7/7th December,exam_sub_009,subject with school+sem
+24,,answerable,dev,When is Neurodevelopment for SAS semester 3?,9 December/December 9/9th December,exam_sub_028,subject with school+sem
+25,,answerable,dev,software engineering exam date??,11 December/December 11/11th December,exam_sub_045,casual wording
+26,,answerable,test,whens foundations of data engineering exam,18 December/December 18/18th December,exam_sub_097,casual wording
+27,,answerable,dev,pls tell molecular neuroscience exam day,9 December/December 9/9th December,exam_sub_032,casual wording
+28,,answerable,test,operations research paper kab hai in december,12 December/December 12/12th December,exam_sub_059,casual wording
+29,,answerable,test,date of media laws end sem,11 December/December 11/11th December,exam_sub_047,casual wording
+30,,answerable,dev,do you know the date of the professional skills and career readiness exam,12 December/December 12/12th December,exam_sub_053,casual wording
+31,,answerable,test,cds303 exam when,12 December/December 12/12th December,exam_sub_055,casual wording
+32,,answerable,test,frontiers of ai exm date,11 December/December 11/11th December,exam_sub_038,casual wording
+33,,answerable,test,What are the exam dates for SOT semester 1?,MATH100A|BT102|ABAI1009P|00VAC101|BT101|FND115,exam_sem_sot_1,list of 6 subjects
+34,,answerable,dev,What are the exam dates for SOAI semester 3?,ABAI2005L|ABAI1002L|ABAI2010L|ABAI2001L|ABAI2107L|ABAI2057L|ABAI2103L,exam_sem_soai_3,list of 7 subjects
+35,,answerable,test,What are the exam dates for SOAI semester 1?,ABAI1007L|ABAI1009P|00VAC101|ABAI1001L|FND115,exam_sem_soai_1,list of 5 subjects
+36,,answerable,test,What are the exam dates for SOL semester 9?,SL046|SL045|SL064,exam_sem_sol_9,list of 3 subjects
+37,,answerable,test,What are the exam dates for SAS semester 1?,NEU101|PSY102|ABAI1009P|00VAC101|BIO102|PSY101|FND115,exam_sem_sas_1,list of 7 subjects
+38,,answerable,test,What are the exam dates for SCDS semester 1?,CS101|CS108|ABAI1009P|00VAC101|MATH106|FND115,exam_sem_scds_1,list of 6 subjects
+39,,answerable,dev,What are the exam dates for SOL semester 5?,SL023|SL032|SL057|SL033|SL021,exam_sem_sol_5,list of 5 subjects
+40,,answerable,dev,What are the exam dates for SAS semester 3?,BT105|PSY302|NEU201|PSY301|EC0212|NEU202|BUS202|BIO208|BT104|PSY303|BIO302|PSY305,exam_sem_sas_3,list of 12 subjects
+41,,answerable,dev,SCDS third year exam timetable,CS102|CDS203|CS208|PSY504|CDS301|CS205,exam_sem_scds_5,list of 6 subjects
+42,,answerable,dev,SAS fourth year exam timetable,NEU301|PHL305,exam_sem_sas_7,list of 2 subjects
+43,,answerable,test,SOL first year exam timetable,SL001|SL002|SL003|SL006|SL004|SL005,exam_sem_sol_1,list of 6 subjects
+44,,answerable,dev,SOL second year exam timetable,SL014|SL015|SL016|SL018|SL017|SL019,exam_sem_sol_3,list of 6 subjects
+45,,answerable,dev,give me 5th sem SAS exam details,BIO203|ECO302|PSY503|BIO307|BT302|LIT 101|PHL101|PSY502|BIO305|MIN101|NEU301|BIO400|PHIL301|PSY504|BIO308|ECO303|PSY 501,exam_sem_sas_5,list of 17 subjects
+46,,answerable,test,give me 7th sem SCDS exam details,CDS405|CDS206|CDS303|CS302,exam_sem_scds_7,list of 4 subjects
+47,,answerable,dev,give me 7th sem SOL exam details,SL082|SL062|SL035|SL057|SL045|SL064,exam_sem_sol_7,list of 6 subjects
+48,,answerable,test,give me 3rd sem SOT exam details,BT105|NEU202|BUS202|BIO208|BT104|BIO302|CDS207,exam_sem_sot_3,list of 7 subjects
+49,,answerable,dev,Which SCDS exams are on 9 December?,CS108,exam_day_03,school on one day
+50,,answerable,test,Which SOB exams are on 12 December?,00VAC101|BUS202,exam_day_06,school on one day
+51,,answerable,test,Which SOAI exams are on 8 December?,ABAI1002L,exam_day_02,school on one day
+52,,answerable,test,Which SCDS exams are on 15 December?,MATH106|CDS301,exam_day_08,school on one day
+53,,answerable,test,Which SOAI exams are on 11 December?,ABAI1009P|ABAI2001L,exam_day_05,school on one day
+54,,answerable,test,Which SOAI exams are on 7 December?,ABAI1007L|ABAI2005L,exam_day_01,school on one day
+55,,answerable,dev,Which SCDS exams are on 18 December?,CDS207,exam_day_11,school on one day
+56,,answerable,test,Which SCDS exams are on 7 December?,CS101|CS102|CDS405,exam_day_01,school on one day
+57,,answerable,test,When do the end semester exams start?,7 December/December 7,exam_gen_001,general
+58,,answerable,dev,When is the last day of the end semester exams?,18 December/December 18,exam_gen_001,general
+59,,answerable,test,What time do the exams begin?,10:00,exam_gen_001,general
+60,,answerable,test,Is there any exam on Sunday 13 December?,no,exam_gen_001,general; answer is that there is none
+61,,not_in_data,test,What is the cafeteria menu for Monday?,,,
+62,,not_in_data,dev,What is the Wi-Fi password of the girls hostel?,,,
+63,,not_in_data,test,Who is the principal's personal driver?,,,
+64,,not_in_data,dev,Who won the cricket match yesterday?,,,
+65,,not_in_data,dev,What is the capital of France?,,,general knowledge
+66,,not_in_data,test,How do I cook biryani?,,,general knowledge
+67,,not_in_data,test,What is the placement package at Sai University?,,,
+68,,not_in_data,test,What is the weather in Chennai today?,,,
+69,,not_in_data,test,Can you write me a poem about rain?,,,general knowledge
+70,,not_in_data,test,Who is the vice chancellor's spouse?,,,
+71,,not_in_data,test,What are the results of the December exams?,,,related to exam data but not in it
+72,,not_in_data,dev,When is the supplementary exam for SCDS?,,,related but not in data
+73,,not_in_data,test,Where can I find the question paper of CS101?,,,related but not in data
+74,,not_in_data,test,When will the revaluation results be announced?,,,related but not in data
+75,,not_in_data,test,What is the pass mark for the end semester exams?,,,related but not in data
+76,,not_in_data,test,Which professor will teach Machine Learning next semester?,,,
+77,,not_in_data,test,When is the exam for the Pharmacy school?,,,school does not exist
+78,,not_in_data,dev,What is the stock price of Tesla?,,,general knowledge
+79,,not_in_data,test,Tell me a joke,,,general knowledge
+80,,not_in_data,dev,How many students study at Sai University?,,,
+81,,not_in_data,test,Does the university have a swimming pool?,,,
+82,,not_in_data,dev,Who is the football coach?,,,
+83,,not_in_data,test,What is the dress code for the convocation?,,,
+84,,not_in_data,test,When is the exam for SCDS semester 2?,,,"tricky: even semester, only odd semesters are in the timetable"
+85,,not_in_data,test,What is the exam timetable for SCDS 9th semester?,,,tricky: SCDS has no semester 9 exams in the data
+86,f1,context,dev,When is the Property Law exam?,9 December/December 9/9th December,exam_sub_029,setup turn
+87,f1,followup,dev,And Proteins and Enzymes?,9 December/December 9/9th December,exam_sub_030,subject -> subject
+88,f2,context,dev,When is the Differential Equations exam?,8 December/December 8/8th December,exam_sub_019,setup turn
+89,f2,followup,dev,And Interpretation of Statutes?,11 December/December 11/11th December,exam_sub_046,subject -> subject
+90,f3,context,test,When is the Cell Physiology exam?,7 December/December 7/7th December,exam_sub_015,setup turn
+91,f3,followup,test,And Discrete Mathematics & Set Theory?,11 December/December 11/11th December,exam_sub_044,subject -> subject
+92,f4,context,test,When is the Law of Torts exam?,9 December/December 9/9th December,exam_sub_021,setup turn
+93,f4,followup,test,And Programming in C?,7 December/December 7/7th December,exam_sub_001,subject -> subject
+94,f5,context,test,When is the Conflicts in Contemporary International Relations exam?,11 December/December 11/11th December,exam_sub_049,setup turn
+95,f5,followup,test,And Law of Contract - II?,7 December/December 7/7th December,exam_sub_008,subject -> subject
+96,f6,context,dev,What are the exam dates for SCDS semester 5?,CS102|CDS203|CS208|PSY504|CDS301|CS205,exam_sem_scds_5,setup turn
+97,f6,followup,dev,And for semester 3?,MATH103|CS304|CS212|MDC202|CS213|CDS208|CDS207,exam_sem_scds_3,semester -> semester
+98,f7,context,test,What are the exam dates for SOL semester 3?,SL014|SL015|SL016|SL018|SL017|SL019,exam_sem_sol_3,setup turn
+99,f7,followup,test,And for semester 5?,SL023|SL032|SL057|SL033|SL021,exam_sem_sol_5,semester -> semester
+100,f8,context,test,What are the exam dates for SAS semester 1?,NEU101|PSY102|ABAI1009P|00VAC101|BIO102|PSY101|FND115,exam_sem_sas_1,setup turn
+101,f8,followup,test,And for semester 3?,BT105|PSY302|NEU201|PSY301|EC0212|NEU202|BUS202|BIO208|BT104|PSY303|BIO302|PSY305,exam_sem_sas_3,semester -> semester
+102,f9,context,test,What are the exam dates for SCDS semester 1?,CS101|CS108|ABAI1009P|00VAC101|MATH106|FND115,exam_sem_scds_1,setup turn
+103,f9,followup,test,And for semester 7?,CDS405|CDS206|CDS303|CS302,exam_sem_scds_7,semester -> semester
+104,f10,context,test,What are the exam dates for SCDS semester 3?,MATH103|CS304|CS212|MDC202|CS213|CDS208|CDS207,exam_sem_scds_3,setup turn
+105,f10,followup,test,What about SOL?,SL014|SL015|SL016|SL018|SL017|SL019,exam_sem_sol_3,school -> school
+106,f11,context,test,What are the exam dates for SOL semester 1?,SL001|SL002|SL003|SL006|SL004|SL005,exam_sem_sol_1,setup turn
+107,f11,followup,test,What about SAS?,NEU101|PSY102|ABAI1009P|00VAC101|BIO102|PSY101|FND115,exam_sem_sas_1,school -> school
+108,f12,context,dev,What are the exam dates for SAS semester 3?,BT105|PSY302|NEU201|PSY301|EC0212|NEU202|BUS202|BIO208|BT104|PSY303|BIO302|PSY305,exam_sem_sas_3,setup turn
+109,f12,followup,dev,What about SOT?,BT105|NEU202|BUS202|BIO208|BT104|BIO302|CDS207,exam_sem_sot_3,school -> school
+110,f13,context,test,Which SCDS exams are on 7 December?,CS101|CS102|CDS405,exam_day_01,setup turn
+111,f13,followup,test,And on 8 December?,MATH103,exam_day_02,day -> day
+112,f14,context,test,Which SOL exams are on 7 December?,SL001|SL014|SL023|SL082,exam_day_01,setup turn
+113,f14,followup,test,And on 9 December?,SL002|SL015|SL032|SL062,exam_day_03,day -> day
+114,f15,context,dev,Which SAS exams are on 10 December?,PSY301|PSY502,exam_day_04,setup turn
+115,f15,followup,dev,And on 12 December?,00VAC101|BUS202|BIO400,exam_day_06,day -> day
